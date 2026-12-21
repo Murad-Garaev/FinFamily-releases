@@ -1,8 +1,8 @@
 {
-  "versionCode": 78,
-  "versionName": "6.18",
-  "apkUrl": "",
-  "apkSize": 0,
-  "sha256": "",
-  "notes": ""
+  "versionCode": 79,
+  "versionName": "6.19",
+  "apkUrl": "https://raw.githubusercontent.com/Murad-Garaev/FinFamily-releases/main/apk/FinFamily-6.19.apk",
+  "apkSize": 3952114,
+  "sha256": "bc43a2a4816bfe05f56f538307a0cea2efbac974343fb6261d11bf8fdb01a9b2",
+  "notes": "Проверка обновлений прямо в приложении: Настройки - Обновления. Скачивание и установка новой версии без магазинов."
 }
