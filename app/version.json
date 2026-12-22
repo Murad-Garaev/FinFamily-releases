@@ -1,8 +1,8 @@
 {
-  "versionCode": 82,
-  "versionName": "6.22",
-  "apkUrl": "https://raw.githubusercontent.com/Murad-Garaev/FinFamily-releases/main/app/apk/FinFamily-6.22.apk",
-  "apkSize": 4269146,
-  "sha256": "da02f79e480495c2d2eb207f14bb67c1cff4778a260fd83b67a71a1a9574dd15",
-  "notes": "Окно обновления при входе: файл качается сам в фоне, останется нажать «Установить» или «Позже». В семье теперь можно удалять участников. Плюс прежнее: база цен, история покупок, кольцо бюджета и чипы платежей."
+  "versionCode": 83,
+  "versionName": "6.23",
+  "apkUrl": "https://raw.githubusercontent.com/Murad-Garaev/FinFamily-releases/main/app/apk/FinFamily-6.23.apk",
+  "apkSize": 4278702,
+  "sha256": "d26a803c9dd70345290a537d5139d3a798170bbc83c05f88ece95de253bf072e",
+  "notes": "Экран карты: номер больше не мозолит глаза — он копируется кнопкой или долгим нажатием на код. Окно под штрихкодом стало выше, а вокруг карточки с кодом — «прожектор»: яркая только она. Логотип магазина со скруглёнными углами и аурой. Новые иконки на экранах покупок, семьи и больших покупок."
 }
