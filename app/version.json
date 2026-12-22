@@ -1,0 +1,8 @@
+{
+  "versionCode": 81,
+  "versionName": "6.21",
+  "apkUrl": "https://raw.githubusercontent.com/Murad-Garaev/FinFamily-releases/main/app/apk/FinFamily-6.21.apk",
+  "apkSize": 4265705,
+  "sha256": "a1d60c4a1705808ea0ee4a852642ff4d058effac6dfbf883f5578a0a383dc091",
+  "notes": "Обновления прямо в приложении: проверка каждые 30 минут, уведомление о новой версии, установка без магазинов. Плюс общий с клоном дизайн: база цен, история покупок, кольцо бюджета и чипы платежей."
+}
